@@ -11,7 +11,7 @@ checkout. MIT licensed, see `LICENSE`.
 
 The pack this setup serves, Qwen4-35B-A3B UD-Q4_K_XL for Basalt (Apache-2.0, runs on
 Ampere and newer), is hosted at
-<https://huggingface.co/marcelo25/Qwen4-35B-A3B-Basalt-UD-Q4_K_XL>.
+<https://huggingface.co/marcelo25/Qwen4-35B-A3B-Basalt-Ampere>.
 
 ## Setup
 
