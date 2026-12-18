@@ -3,6 +3,10 @@
 Optional Windows helper around `bin\basalt.exe` and the JSON configs in `<repo>\configs`.
 It derives the repo root from its own location, so no personal path is baked into the repo.
 
+It is kept out of the Basalt repository because Basalt's CONTRIBUTING.md ships no run
+scripts; this repo is its storage home. `INSTALL.md` covers installing it into a
+checkout. MIT licensed, see `LICENSE`.
+
 ## Setup
 
 Either call it from the repo:
